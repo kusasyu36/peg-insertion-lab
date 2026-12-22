@@ -35,14 +35,15 @@ results/            200 回ずつの評価結果
 
 ## 動かし方
 
+`zsh scripts/run_all.sh` で、画像づくりから数字のまとめまでを続けて行えます。1つずつ動かす場合は次のとおりです。
+
 ```
 python3.11 -m venv .venv && .venv/bin/pip install -r requirements.txt
 export PYTHONPATH=.
-.venv/bin/python scripts/render_dataset.py   # 学習・試験用の画像（画面の描画が必要）
+.venv/bin/python scripts/render_dataset.py   # 学習・試験・カメラずれ試験の画像（画面の描画が必要）
 .venv/bin/python scripts/train_vision.py     # CNN の学習
-.venv/bin/python scripts/evaluate.py         # ふつうのカメラで 7 つのやり方を比較
-ONLY=test_shift .venv/bin/python scripts/render_dataset.py
-TEST=test_shift CONDS=C,D,E .venv/bin/python scripts/evaluate.py   # カメラがずれた場合
+TEST=test .venv/bin/python scripts/evaluate.py           # ふつうのカメラで 7 つのやり方を比較
+TEST=test_shift .venv/bin/python scripts/evaluate.py     # カメラがずれた場合（7 つのやり方）
 .venv/bin/python scripts/analyze_failures.py  # 提案手法の失敗の原因を調べる
 .venv/bin/python scripts/summarize.py        # 数字をまとめる（README の表も更新）
 .venv/bin/python scripts/make_video.py       # 動画
