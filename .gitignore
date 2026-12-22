@@ -9,3 +9,9 @@ report/
 results/summary.md
 results/trials.csv
 .claude/
+!models/touch.npz
+!models/touch_noft.npz
+!models/residual.npz
+!models/residual_noft.npz
+!results/g_est_*.npz
+docs_protocol.md

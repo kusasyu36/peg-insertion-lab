@@ -30,7 +30,9 @@ class EpisodeResult:
     log: dict = field(default_factory=dict)
     end_force: float = 0.0       # 最後の 1 秒の接触力の平均 [N]（押しつけ続けている力）
     max_tilt_deg: float = 0.0    # 棒の傾きの最大 [度]
-    spiral_radius_mm: float = 0.0  # 渦巻き探索で到達した半径 [mm]
+    spiral_radius_mm: float = 0.0  # 渦巻き探索で指令した半径 [mm]
+    tip_radius_mm: float = 0.0     # 探索中に先端が推定位置から実際に離れた最大距離 [mm]
+    tip_hole_min_mm: float = 0.0   # 探索中に先端が穴の中心へ最も近づいた距離 [mm]
 
 
 def run_episode(cfg: SceneConfig, est_xy, mode: str = "compliant", time_limit: float = 15.0,
@@ -72,6 +74,8 @@ def run_episode(cfg: SceneConfig, est_xy, mode: str = "compliant", time_limit: f
     f_hist = []
     max_tilt = 0.0
     r_reached = 0.0
+    tip_r = 0.0
+    tip_hole = np.inf
     step = 0
     success = False
 
@@ -97,7 +101,8 @@ def run_episode(cfg: SceneConfig, est_xy, mode: str = "compliant", time_limit: f
             k = stiff_k
             phase = "descend"
         else:
-            k = stiff_k if mode == "stiff_search" else soft_k
+            # 固い制御＋探索: 横だけ固く、縦は D と同じ柔らかさ（押しつけ力を D とそろえ、横の固さだけの違いにする）
+            k = np.array([3000.0, 3000.0, 300.0]) if mode == "stiff_search" else soft_k
             z_cmd = max(approach_z - 0.03 * t_phase, tip[2] - press, push_z)   # 3 cm/s で下ろす
             if phase == "descend":
                 target = np.array([est[0], est[1], z_cmd])
@@ -113,6 +118,8 @@ def run_episode(cfg: SceneConfig, est_xy, mode: str = "compliant", time_limit: f
                 theta += spiral_speed * dt / max(r, 0.002)
                 r = spiral_pitch * theta / (2 * np.pi)
                 r_reached = r
+                tip_r = max(tip_r, float(np.linalg.norm(tip[:2] - est)))
+                tip_hole = min(tip_hole, float(np.linalg.norm(tip[:2] - hole)))
                 off = r * np.array([np.cos(theta), np.sin(theta)])
                 target = np.array([est[0] + off[0], est[1] + off[1], tip[2] - press])
                 if depth > 0.004:
@@ -153,4 +160,5 @@ def run_episode(cfg: SceneConfig, est_xy, mode: str = "compliant", time_limit: f
         est_error_mm=float(np.linalg.norm(est - hole) * 1000), log=log,
         end_force=float(np.mean(f_hist[-int(1.0 / dt):])) if f_hist else 0.0,
         max_tilt_deg=max_tilt, spiral_radius_mm=r_reached * 1000,
+        tip_radius_mm=tip_r * 1000, tip_hole_min_mm=(tip_hole * 1000 if np.isfinite(tip_hole) else -1.0),
     )
