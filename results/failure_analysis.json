@@ -1,0 +1,114 @@
+{
+ "test": {
+  "n_fail": 0,
+  "n_success_if_60s": 0,
+  "n_radius_short": 0,
+  "items": []
+ },
+ "test_shift": {
+  "n_fail": 11,
+  "n_success_if_60s": 10,
+  "n_radius_short": 0,
+  "items": [
+   {
+    "trial": 6,
+    "est_error_mm": 5.23,
+    "radius_at_15s_mm": 9.91,
+    "success_60s": true,
+    "time_60s": 15.18,
+    "radius_60s_mm": 9.91,
+    "end_force_60s": 17.7
+   },
+   {
+    "trial": 21,
+    "est_error_mm": 4.778,
+    "radius_at_15s_mm": 9.91,
+    "success_60s": true,
+    "time_60s": 15.19,
+    "radius_60s_mm": 9.91,
+    "end_force_60s": 17.6
+   },
+   {
+    "trial": 26,
+    "est_error_mm": 4.903,
+    "radius_at_15s_mm": 9.85,
+    "success_60s": true,
+    "time_60s": 15.04,
+    "radius_60s_mm": 9.85,
+    "end_force_60s": 16.6
+   },
+   {
+    "trial": 40,
+    "est_error_mm": 5.252,
+    "radius_at_15s_mm": 9.87,
+    "success_60s": true,
+    "time_60s": 15.07,
+    "radius_60s_mm": 9.87,
+    "end_force_60s": 16.2
+   },
+   {
+    "trial": 46,
+    "est_error_mm": 5.094,
+    "radius_at_15s_mm": 9.93,
+    "success_60s": true,
+    "time_60s": 15.25,
+    "radius_60s_mm": 9.94,
+    "end_force_60s": 18.1
+   },
+   {
+    "trial": 99,
+    "est_error_mm": 5.013,
+    "radius_at_15s_mm": 9.92,
+    "success_60s": true,
+    "time_60s": 15.2,
+    "radius_60s_mm": 9.92,
+    "end_force_60s": 18.0
+   },
+   {
+    "trial": 108,
+    "est_error_mm": 5.332,
+    "radius_at_15s_mm": 9.93,
+    "success_60s": true,
+    "time_60s": 15.25,
+    "radius_60s_mm": 9.94,
+    "end_force_60s": 18.4
+   },
+   {
+    "trial": 119,
+    "est_error_mm": 5.595,
+    "radius_at_15s_mm": 9.87,
+    "success_60s": true,
+    "time_60s": 15.08,
+    "radius_60s_mm": 9.87,
+    "end_force_60s": 17.2
+   },
+   {
+    "trial": 137,
+    "est_error_mm": 2.716,
+    "radius_at_15s_mm": 9.93,
+    "success_60s": true,
+    "time_60s": 27.88,
+    "radius_60s_mm": 14.76,
+    "end_force_60s": 29.1
+   },
+   {
+    "trial": 171,
+    "est_error_mm": 4.615,
+    "radius_at_15s_mm": 9.9,
+    "success_60s": true,
+    "time_60s": 15.17,
+    "radius_60s_mm": 9.9,
+    "end_force_60s": 18.0
+   },
+   {
+    "trial": 187,
+    "est_error_mm": 2.537,
+    "radius_at_15s_mm": 9.93,
+    "success_60s": false,
+    "time_60s": 60.0,
+    "radius_60s_mm": 22.98,
+    "end_force_60s": 17.8
+   }
+  ]
+ }
+}

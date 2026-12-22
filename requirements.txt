@@ -1,0 +1,8 @@
+mujoco>=4.2
+numpy
+torch
+imageio
+imageio-ffmpeg
+pillow
+matplotlib
+reportlab

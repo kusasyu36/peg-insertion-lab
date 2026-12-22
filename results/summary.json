@@ -1,0 +1,314 @@
+{
+ "test": {
+  "A_nominal_stiff": {
+   "name": "カタログ位置 ＋ 固い位置制御",
+   "k": 0,
+   "n": 200,
+   "rate": 0.0,
+   "lo": 0.0,
+   "hi": 0.018846005918320894,
+   "time_med": null,
+   "max_force_med": 422.825,
+   "end_force_med": 324.67999999999995,
+   "tilt_med": 86.1,
+   "err_med": 25.5935
+  },
+  "B_nominal_impedance": {
+   "name": "カタログ位置 ＋ インピーダンス制御",
+   "k": 8,
+   "n": 200,
+   "rate": 0.04,
+   "lo": 0.02040538715065641,
+   "hi": 0.07693293829419882,
+   "time_med": 11.865,
+   "max_force_med": 29.24,
+   "end_force_med": 19.83,
+   "tilt_med": 4.5,
+   "err_med": 25.5935
+  },
+  "C_vision_stiff": {
+   "name": "AI ＋ 固い位置制御",
+   "k": 193,
+   "n": 200,
+   "rate": 0.965,
+   "lo": 0.9295285391333187,
+   "hi": 0.9829446753626429,
+   "time_med": 3.942,
+   "max_force_med": 0.0,
+   "end_force_med": 0.0,
+   "tilt_med": 1.7,
+   "err_med": 0.2695
+  },
+  "D_vision_impedance": {
+   "name": "AI ＋ インピーダンス制御＋探索（提案）",
+   "k": 200,
+   "n": 200,
+   "rate": 1.0,
+   "lo": 0.9811539940816791,
+   "hi": 1.0,
+   "time_med": 4.296,
+   "max_force_med": 7.78,
+   "end_force_med": 0.28,
+   "tilt_med": 1.7,
+   "err_med": 0.2695
+  },
+  "E_true_impedance": {
+   "name": "本当の位置 ＋ インピーダンス制御（上限の参考）",
+   "k": 200,
+   "n": 200,
+   "rate": 1.0,
+   "lo": 0.9811539940816791,
+   "hi": 1.0,
+   "time_med": 4.296,
+   "max_force_med": 7.77,
+   "end_force_med": 0.28,
+   "tilt_med": 1.7,
+   "err_med": 0.0
+  },
+  "F_vision_stiff_search": {
+   "name": "AI ＋ 固い位置制御＋探索",
+   "k": 199,
+   "n": 200,
+   "rate": 0.995,
+   "lo": 0.9722256001302286,
+   "hi": 0.999116854010634,
+   "time_med": 4.072,
+   "max_force_med": 57.084999999999994,
+   "end_force_med": 1.14,
+   "tilt_med": 1.7,
+   "err_med": 0.2695
+  },
+  "G_vision_impedance_nosearch": {
+   "name": "AI ＋ インピーダンス制御、探索なし",
+   "k": 174,
+   "n": 200,
+   "rate": 0.87,
+   "lo": 0.8163353692726989,
+   "hi": 0.9097185863477437,
+   "time_med": 4.296,
+   "max_force_med": 7.78,
+   "end_force_med": 0.28,
+   "tilt_med": 1.7,
+   "err_med": 0.2695
+  }
+ },
+ "test_est": {
+  "mean": 0.294625,
+  "median": 0.2695,
+  "p95": 0.5873999999999998,
+  "max": 0.762
+ },
+ "test_shift": {
+  "A_nominal_stiff": {
+   "name": "カタログ位置 ＋ 固い位置制御",
+   "k": 0,
+   "n": 200,
+   "rate": 0.0,
+   "lo": 0.0,
+   "hi": 0.018846005918320894,
+   "time_med": null,
+   "max_force_med": 424.565,
+   "end_force_med": 327.26,
+   "tilt_med": 86.1,
+   "err_med": 24.3425
+  },
+  "B_nominal_impedance": {
+   "name": "カタログ位置 ＋ インピーダンス制御",
+   "k": 8,
+   "n": 200,
+   "rate": 0.04,
+   "lo": 0.02040538715065641,
+   "hi": 0.07693293829419882,
+   "time_med": 12.375,
+   "max_force_med": 29.275,
+   "end_force_med": 19.83,
+   "tilt_med": 4.5,
+   "err_med": 24.3425
+  },
+  "C_vision_stiff": {
+   "name": "AI ＋ 固い位置制御",
+   "k": 8,
+   "n": 200,
+   "rate": 0.04,
+   "lo": 0.02040538715065641,
+   "hi": 0.07693293829419882,
+   "time_med": 3.944,
+   "max_force_med": 960.175,
+   "end_force_med": 348.2,
+   "tilt_med": 174.2,
+   "err_med": 2.7095000000000002
+  },
+  "D_vision_impedance": {
+   "name": "AI ＋ インピーダンス制御＋探索（提案）",
+   "k": 189,
+   "n": 200,
+   "rate": 0.945,
+   "lo": 0.9042120755340645,
+   "hi": 0.9690149791986299,
+   "time_med": 9.71,
+   "max_force_med": 30.735,
+   "end_force_med": 17.994999999999997,
+   "tilt_med": 4.3,
+   "err_med": 2.7095000000000002
+  },
+  "E_true_impedance": {
+   "name": "本当の位置 ＋ インピーダンス制御（上限の参考）",
+   "k": 200,
+   "n": 200,
+   "rate": 1.0,
+   "lo": 0.9811539940816791,
+   "hi": 1.0,
+   "time_med": 4.296,
+   "max_force_med": 7.745,
+   "end_force_med": 0.28,
+   "tilt_med": 1.7,
+   "err_med": 0.0
+  },
+  "F_vision_stiff_search": {
+   "name": "AI ＋ 固い位置制御＋探索",
+   "k": 19,
+   "n": 200,
+   "rate": 0.095,
+   "lo": 0.06166261364986359,
+   "hi": 0.14360265114397636,
+   "time_med": 7.684,
+   "max_force_med": 234.49,
+   "end_force_med": 201.51,
+   "tilt_med": 52.05,
+   "err_med": 2.7095000000000002
+  },
+  "G_vision_impedance_nosearch": {
+   "name": "AI ＋ インピーダンス制御、探索なし",
+   "k": 4,
+   "n": 200,
+   "rate": 0.02,
+   "lo": 0.007804300176394188,
+   "hi": 0.050287865505193874,
+   "time_med": 4.29,
+   "max_force_med": 22.75,
+   "end_force_med": 22.52,
+   "tilt_med": 1.7,
+   "err_med": 2.7095000000000002
+  }
+ },
+ "test_shift_est": {
+  "mean": 2.8602650000000005,
+  "median": 2.7095000000000002,
+  "p95": 5.2311,
+  "max": 6.522
+ },
+ "failures": {
+  "test": {
+   "n_fail": 0,
+   "n_success_if_60s": 0,
+   "n_radius_short": 0,
+   "items": []
+  },
+  "test_shift": {
+   "n_fail": 11,
+   "n_success_if_60s": 10,
+   "n_radius_short": 0,
+   "items": [
+    {
+     "trial": 6,
+     "est_error_mm": 5.23,
+     "radius_at_15s_mm": 9.91,
+     "success_60s": true,
+     "time_60s": 15.18,
+     "radius_60s_mm": 9.91,
+     "end_force_60s": 17.7
+    },
+    {
+     "trial": 21,
+     "est_error_mm": 4.778,
+     "radius_at_15s_mm": 9.91,
+     "success_60s": true,
+     "time_60s": 15.19,
+     "radius_60s_mm": 9.91,
+     "end_force_60s": 17.6
+    },
+    {
+     "trial": 26,
+     "est_error_mm": 4.903,
+     "radius_at_15s_mm": 9.85,
+     "success_60s": true,
+     "time_60s": 15.04,
+     "radius_60s_mm": 9.85,
+     "end_force_60s": 16.6
+    },
+    {
+     "trial": 40,
+     "est_error_mm": 5.252,
+     "radius_at_15s_mm": 9.87,
+     "success_60s": true,
+     "time_60s": 15.07,
+     "radius_60s_mm": 9.87,
+     "end_force_60s": 16.2
+    },
+    {
+     "trial": 46,
+     "est_error_mm": 5.094,
+     "radius_at_15s_mm": 9.93,
+     "success_60s": true,
+     "time_60s": 15.25,
+     "radius_60s_mm": 9.94,
+     "end_force_60s": 18.1
+    },
+    {
+     "trial": 99,
+     "est_error_mm": 5.013,
+     "radius_at_15s_mm": 9.92,
+     "success_60s": true,
+     "time_60s": 15.2,
+     "radius_60s_mm": 9.92,
+     "end_force_60s": 18.0
+    },
+    {
+     "trial": 108,
+     "est_error_mm": 5.332,
+     "radius_at_15s_mm": 9.93,
+     "success_60s": true,
+     "time_60s": 15.25,
+     "radius_60s_mm": 9.94,
+     "end_force_60s": 18.4
+    },
+    {
+     "trial": 119,
+     "est_error_mm": 5.595,
+     "radius_at_15s_mm": 9.87,
+     "success_60s": true,
+     "time_60s": 15.08,
+     "radius_60s_mm": 9.87,
+     "end_force_60s": 17.2
+    },
+    {
+     "trial": 137,
+     "est_error_mm": 2.716,
+     "radius_at_15s_mm": 9.93,
+     "success_60s": true,
+     "time_60s": 27.88,
+     "radius_60s_mm": 14.76,
+     "end_force_60s": 29.1
+    },
+    {
+     "trial": 171,
+     "est_error_mm": 4.615,
+     "radius_at_15s_mm": 9.9,
+     "success_60s": true,
+     "time_60s": 15.17,
+     "radius_60s_mm": 9.9,
+     "end_force_60s": 18.0
+    },
+    {
+     "trial": 187,
+     "est_error_mm": 2.537,
+     "radius_at_15s_mm": 9.93,
+     "success_60s": false,
+     "time_60s": 60.0,
+     "radius_60s_mm": 22.98,
+     "end_force_60s": 17.8
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+scratch/
+data/
+*.npz
+video/
+report/
+.DS_Store
+results/summary.md
+results/trials.csv
+.claude/
